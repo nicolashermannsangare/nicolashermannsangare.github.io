@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Nicolas Hermann Sangaré, étudiant ingénieur à ESEO, spécialisé en électronique et systèmes embarqués.">
+  <title>Nicolas Hermann Sangaré | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil">NHS<span>.</span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#parcours">Parcours</a>
+      <a class="nav-contact" href="#contact">Me contacter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Étudiant ingénieur à ESEO · Angers</p>
+        <h1>Bonjour, moi c’est<br><span>Nicolas Hermann<br class="mobile-break"> Sangaré.</span></h1>
+        <h2>Électronique <b>&</b> systèmes embarqués</h2>
+        <p class="intro">Je développe mes compétences en électronique et en programmation à travers des projets concrets. Curieux et motivé, je souhaite contribuer à la conception de solutions techniques innovantes.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projets">Découvrir mes projets <span>↗</span></a>
+          <a class="button secondary" href="#contact">Me contacter</a>
+        </div>
+        <p class="availability">À la recherche d’un stage en électronique et systèmes embarqués.</p>
+      </div>
+      <div class="hero-art" aria-label="Illustration décorative de circuit électronique">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="chip"><div class="chip-inner">NHS<small>ENGINEERING</small></div></div>
+        <span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span>
+        <span class="circuit-label label-a">ELECTRONICS</span>
+        <span class="circuit-label label-b">EMBEDDED SYSTEMS</span>
+      </div>
+    </section>
+
+    <section class="section about" id="apropos">
+      <div class="section-heading"><p class="eyebrow">01 / À PROPOS</p><h2>Apprendre, concevoir,<br><span>expérimenter.</span></h2></div>
+      <div class="about-text">
+        <p>Je suis étudiant en première année du cycle ingénieur à <strong>ESEO, à Angers</strong>. Mon parcours m’a permis de développer des bases scientifiques et techniques que je souhaite approfondir dans les domaines de l’électronique et des systèmes embarqués.</p>
+        <p>J’aime passer de la théorie à la pratique : comprendre un circuit, programmer un microcontrôleur, tester une solution et améliorer le résultat. Je suis actuellement à la recherche d’un stage pour découvrir le monde professionnel et mettre mes compétences en pratique.</p>
+        <div class="quick-facts"><div><strong>01</strong><span>Électronique</span></div><div><strong>02</strong><span>Systèmes embarqués</span></div><div><strong>03</strong><span>Projets pratiques</span></div></div>
+      </div>
+    </section>
+
+    <section class="section skills" id="competences">
+      <div class="section-heading"><p class="eyebrow">02 / COMPÉTENCES</p><h2>Mes outils<br><span>techniques.</span></h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><div class="card-icon">⌁</div><h3>Électronique</h3><p>Électronique analogique, lecture de schémas, conception et réalisation de circuits imprimés (PCB).</p><div class="tags"><span>Analogique</span><span>PCB</span><span>Mesures</span></div></article>
+        <article class="skill-card"><div class="card-icon">⌘</div><h3>Systèmes embarqués</h3><p>Découverte et mise en œuvre de systèmes à microcontrôleurs, capteurs et actionneurs.</p><div class="tags"><span>Arduino</span><span>Capteurs</span><span>Microcontrôleurs</span></div></article>
+        <article class="skill-card"><div class="card-icon">&lt;/&gt;</div><h3>Programmation</h3><p>Programmation et développement de solutions techniques dans le cadre de projets académiques.</p><div class="tags"><span>C / C++</span><span>Python</span><span>HTML / CSS</span></div></article>
+      </div>
+      <p class="small-note">Compétences en cours de développement dans le cadre de ma formation et de mes projets.</p>
+    </section>
+
+    <section class="section projects" id="projets">
+      <div class="section-heading"><p class="eyebrow">03 / RÉALISATIONS</p><h2>Quelques projets<br><span>qui me ressemblent.</span></h2></div>
+      <div class="project-grid">
+        <article class="project-card featured"><div class="project-visual visual-pcb"><span class="visual-caption">PCB DESIGN</span><div class="board"><i></i><i></i><i></i><i></i><b>PCB</b></div></div><div class="project-content"><p class="project-type">ÉLECTRONIQUE · CONCEPTION</p><h3>Conception d’un circuit imprimé</h3><p>Réalisation d’un PCB dans le cadre d’un projet de formation : préparation du circuit, conception et vérification du résultat.</p><div class="tags"><span>PCB</span><span>Électronique</span></div></div></article>
+        <article class="project-card"><div class="project-visual visual-audio"><span class="wave">〰</span><span class="visual-caption">AUDIO AMPLIFIER</span></div><div class="project-content"><p class="project-type">ÉLECTRONIQUE ANALOGIQUE</p><h3>Amplificateur audio</h3><p>Étude et réalisation d’un amplificateur audio, avec présentation de son principe de fonctionnement et des étapes du projet.</p><div class="tags"><span>Amplification</span><span>Analogique</span></div></div></article>
+        <article class="project-card"><div class="project-visual visual-arduino"><span class="visual-caption">ARDUINO PROJECT</span><div class="sensor">◉<small>ULTRASON</small></div><div class="sensor-line"></div></div><div class="project-content"><p class="project-type">SYSTÈMES EMBARQUÉS</p><h3>Poubelle intelligente</h3><p>Prototype utilisant une carte Arduino, un capteur ultrasonique et un servomoteur pour automatiser l’ouverture du couvercle.</p><div class="tags"><span>Arduino</span><span>Ultrason</span><span>Servomoteur</span></div></div></article>
+        <article class="project-card"><div class="project-visual visual-cane"><span class="visual-caption">SMART ASSISTIVE DEVICE</span><div class="cane-shape">╱<span>●</span></div></div><div class="project-content"><p class="project-type">SYSTÈMES EMBARQUÉS</p><h3>Canne intelligente</h3><p>Projet de canne d’assistance basé sur Arduino, visant à explorer l’utilisation de capteurs pour détecter les obstacles.</p><div class="tags"><span>Arduino</span><span>Capteurs</span></div></div></article>
+      </div>
+      <p class="small-note">Les descriptions pourront être enrichies avec tes photos, schémas, codes et résultats de tests. Ajoute uniquement les détails correspondant à ce que tu as réellement réalisé.</p>
+    </section>
+
+    <section class="section education" id="parcours">
+      <div class="section-heading"><p class="eyebrow">04 / FORMATION</p><h2>Mon parcours<br><span>académique.</span></h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="timeline-date">ACTUELLEMENT</span><div><h3>Cycle ingénieur – ESEO</h3><p>Première année · Angers, France</p><small>Formation d’ingénieur et développement de compétences scientifiques et techniques.</small></div></div>
+        <div class="timeline-item"><span class="timeline-date">2 ANNÉES</span><div><h3>Classe préparatoire – ITMA</h3><p>Préparation au cycle ingénieur</p><small>Approfondissement des fondamentaux scientifiques et des sciences de l’ingénieur.</small></div></div>
+        <div class="timeline-item"><span class="timeline-date">2023 – 2024</span><div><h3>Baccalauréat en sciences expérimentales</h3><p>Formation secondaire</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="eyebrow">05 / CONTACT</p>
+      <h2>Un projet ou une opportunité<br>de stage ? <span>Échangeons.</span></h2>
+      <p>Je serais heureux d’échanger avec vous au sujet d’un stage en électronique ou en systèmes embarqués.</p>
+      <a class="button light" href="mailto:nicolashermannsa@gmail.com">nicolashermannsa@gmail.com ↗</a>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/nicolas-hermann-sangare-ba7a6a448/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗ <small>(ajouter ton profil)</small></a>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#accueil">NHS<span>.</span></a><p>© 2026 Nicolas Hermann Sangaré · Portfolio personnel</p><a href="#accueil">Retour en haut ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
